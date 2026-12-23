@@ -153,23 +153,24 @@ button {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
-  padding: 2px 0 12px;
+  gap: 20px;
+  padding: 4px 0 14px;
 }
 
 .brand {
+  flex: 1 1 auto;
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 18px;
   min-width: 0;
 }
 
 .emblem {
   flex: 0 0 auto;
-  width: 68px;
-  height: 68px;
+  width: 78px;
+  height: 78px;
   padding: 4px;
-  border: 2px solid rgba(230, 185, 79, 0.85);
+  border: 2px solid rgba(230, 185, 79, 0.9);
   border-radius: 50%;
   background: #fffdf7;
   object-fit: contain;
@@ -177,7 +178,31 @@ button {
 }
 
 .brand-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
   min-width: 0;
+}
+
+.header-photo {
+  flex: 0 0 auto;
+  width: 236px;
+  height: 112px;
+  margin: 0;
+  overflow: hidden;
+  border: 2px solid rgba(230, 185, 79, 0.8);
+  border-radius: 12px;
+  background: #2a1b1b;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.32);
+}
+
+.header-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
 }
 
 .nation-name {
@@ -201,12 +226,12 @@ button {
 
 .demo-badge {
   flex: 0 0 auto;
-  padding: 5px 11px;
+  padding: 5px 12px;
   border: 1px solid rgba(230, 185, 79, 0.65);
   border-radius: 999px;
   background: rgba(51, 4, 10, 0.28);
   color: #f6dfa0;
-  font-size: 10.5px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.11em;
   white-space: nowrap;
@@ -226,13 +251,13 @@ button {
 }
 
 .masthead h1 {
-  max-width: 1100px;
+  max-width: none;
   margin: 0;
   color: #fff9ec;
   font-family: "Segoe UI", "Arial", sans-serif;
-  font-size: clamp(22px, 2.3vw, 32px);
+  font-size: clamp(20px, 1.9vw, 28px);
   font-weight: 700;
-  line-height: 1.22;
+  line-height: 1.24;
   letter-spacing: 0.005em;
   text-wrap: balance;
 }
@@ -758,6 +783,28 @@ textarea:focus {
     padding: 18px 18px 30px;
   }
 
+  .masthead-top {
+    gap: 14px;
+  }
+
+  .brand {
+    gap: 14px;
+  }
+
+  .emblem {
+    width: 64px;
+    height: 64px;
+  }
+
+  .masthead h1 {
+    font-size: clamp(19px, 2.7vw, 24px);
+  }
+
+  .header-photo {
+    width: 188px;
+    height: 94px;
+  }
+
   .layout {
     grid-template-columns: 1fr;
     gap: 18px;
@@ -779,31 +826,47 @@ textarea:focus {
   }
 
   .masthead-top {
-    align-items: center;
+    align-items: stretch;
     flex-wrap: wrap;
-    gap: 10px;
+    gap: 12px;
     padding-bottom: 12px;
   }
 
   .brand {
+    flex: 1 1 100%;
+    align-items: flex-start;
     gap: 12px;
   }
 
   .emblem {
-    width: 54px;
-    height: 54px;
+    width: 56px;
+    height: 56px;
     padding: 3px;
   }
 
+  .brand-text {
+    gap: 8px;
+  }
+
   .masthead h1 {
-    font-size: 21px;
-    line-height: 1.25;
+    font-size: 20px;
+    line-height: 1.26;
   }
 
   .demo-badge {
-    padding: 5px 9px;
+    padding: 4px 10px;
     font-size: 10px;
-    margin-left: auto;
+  }
+
+  .header-photo {
+    flex: 1 1 100%;
+    width: 100%;
+    height: 88px;
+    border-radius: 10px;
+  }
+
+  .header-photo img {
+    object-position: center 46%;
   }
 
   .masthead-rule {

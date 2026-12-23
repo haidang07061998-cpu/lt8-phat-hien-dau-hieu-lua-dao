@@ -41,6 +41,8 @@ STATIC_FILES = {
     "/style.css": ("style.css", "text/css; charset=utf-8"),
     "/app.js": ("app.js", "application/javascript; charset=utf-8"),
     "/logo-cong-an.png": ("logo-cong-an.png", "image/png"),
+    "/logo-hoc-vien.png": ("logo-hoc-vien.png", "image/png"),
+    "/hoc-vien-an-ninh.jpg": ("hoc-vien-an-ninh.jpg", "image/jpeg"),
     "/dong-son-drum.svg": ("dong-son-drum.svg", "image/svg+xml"),
 }
 DISCLAIMER = "Kết quả chỉ mang tính hỗ trợ cảnh báo, không thay thế kiểm chứng thực tế."
