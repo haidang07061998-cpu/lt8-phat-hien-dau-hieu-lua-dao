@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trợ lý cảnh báo lừa đảo trực tuyến</title>
+  <meta name="description" content="Kiểm tra dấu hiệu lừa đảo trong tin nhắn và nội dung trực tuyến tiếng Việt.">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <div class="masthead-top">
+        <p class="brand-sub">Hệ thống hỗ trợ cảnh báo lừa đảo trực tuyến</p>
+        <span class="demo-badge">BẢN MINH HỌA</span>
+      </div>
+
+      <div class="masthead-main">
+        <p class="eyebrow">Trợ lý cảnh báo · Tiếng Việt</p>
+        <h1>Phát hiện dấu hiệu lừa đảo trong tin nhắn &amp; nội dung trực tuyến</h1>
+        <p class="subtitle">Nhập tin nhắn, bài đăng, bình luận hoặc tin rao bán để nhận mức cảnh báo kèm xác suất và lý do dễ hiểu.</p>
+      </div>
+
+      <div class="masthead-rule" aria-hidden="true"></div>
+    </header>
+
+    <main class="layout">
+      <section class="card input-card" aria-labelledby="input-title">
+        <div class="section-head">
+          <h2 id="input-title">Nội dung cần kiểm tra</h2>
+          <span class="hint">Ctrl + Enter để phân tích</span>
+        </div>
+
+        <span class="field-label" id="channel-label">Kênh nội dung</span>
+        <div class="channel-grid" role="group" aria-labelledby="channel-label">
+          <button type="button" class="channel-btn is-active" data-channel="sms" aria-pressed="true">Tin nhắn</button>
+          <button type="button" class="channel-btn" data-channel="online_post" aria-pressed="false">Bài đăng</button>
+          <button type="button" class="channel-btn" data-channel="online_comment" aria-pressed="false">Bình luận</button>
+          <button type="button" class="channel-btn" data-channel="online_listing" aria-pressed="false">Tin rao bán</button>
+        </div>
+
+        <label class="field-label" for="message">Nội dung</label>
+        <textarea id="message" rows="4" maxlength="4000" placeholder="Dán tin nhắn hoặc nội dung cần kiểm tra vào đây..." spellcheck="false"></textarea>
+        <div class="input-meta">
+          <span id="char-count">0 / 4000</span>
+          <button type="button" id="clear-btn" class="link-btn">Xóa nội dung</button>
+        </div>
+
+        <div class="examples">
+          <p class="field-label">Ví dụ nhanh</p>
+          <div class="chips" id="examples"></div>
+        </div>
+
+        <div class="actions">
+          <button type="button" id="analyze-btn" class="primary-btn">Phân tích ngay</button>
+        </div>
+        <p id="form-error" class="error" role="alert" hidden></p>
+      </section>
+
+      <div class="result-column">
+        <section class="card result-card" aria-labelledby="result-title">
+          <div class="section-head">
+            <h2 id="result-title">Kết quả cảnh báo</h2>
+          </div>
+
+          <div id="result-empty" class="empty-state">
+            <div class="empty-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3 4.5 6v5.2c0 4.5 3.2 8.7 7.5 9.8 4.3-1.1 7.5-5.3 7.5-9.8V6L12 3Z"></path>
+                <path d="M12 8v4.5"></path>
+                <circle cx="12" cy="16" r="0.8" fill="currentColor" stroke="none"></circle>
+              </svg>
+            </div>
+            <p>Nhập nội dung hoặc chọn một ví dụ để bắt đầu phân tích.</p>
+          </div>
+
+          <div id="result" class="result" hidden aria-live="polite">
+            <div class="result-top">
+              <span id="level-badge" class="badge safe"></span>
+              <span id="channel-label-result" class="channel-label"></span>
+            </div>
+
+            <div class="prob-block">
+              <div class="prob-row">
+                <span>Xác suất có dấu hiệu lừa đảo</span>
+                <strong id="prob-value">0%</strong>
+              </div>
+              <div class="meter" id="prob-meter" role="progressbar" aria-label="Xác suất có dấu hiệu lừa đảo" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <span id="prob-fill" class="meter-fill safe"></span>
+              </div>
+            </div>
+
+            <div id="reason-block" class="reason-block" hidden>
+              <h3 id="reason-title">Lý do cảnh báo</h3>
+              <ul id="reason-list" class="reason-list"></ul>
+            </div>
+
+            <p id="result-note" class="note" hidden></p>
+
+            <div id="deep-block" class="aux-block" hidden>
+              <h3>Mô hình học sâu (MLP)</h3>
+              <p id="deep-line" class="aux-line"></p>
+            </div>
+
+            <div id="ai-block" class="aux-block" hidden>
+              <h3>Nhận xét từ AI (Google Gemini)</h3>
+              <p id="ai-summary" class="aux-line"></p>
+              <ul id="ai-advice" class="reason-list"></ul>
+              <p id="ai-note" class="aux-note" hidden></p>
+            </div>
+
+            <p class="disclaimer" id="disclaimer">Kết quả chỉ mang tính hỗ trợ cảnh báo, không thay thế kiểm chứng thực tế.</p>
+          </div>
+        </section>
+
+        <footer>
+          <span>Công cụ minh họa · Dữ liệu giả lập · Không lưu nội dung tại máy chủ</span>
+          <span>Chỉ gửi nội dung tới Google Gemini khi bật GEMINI_API_KEY · Không phải cổng thông tin chính thức</span>
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <noscript>
+    <p style="text-align:center;color:#8f0f1f;">Cần bật JavaScript để sử dụng giao diện.</p>
+  </noscript>
+  <script src="/app.js"></script>
+</body>
+</html>

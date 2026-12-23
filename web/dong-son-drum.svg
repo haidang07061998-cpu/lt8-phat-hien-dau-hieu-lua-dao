@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <g id="bird">
+      <path d="M361 124C378 112 397 109 413 116L437 109L423 122C414 127 402 127 392 123C380 129 369 129 357 126" stroke-width="3"/>
+      <path d="M393 114C388 100 376 91 358 90C365 98 371 107 375 119" stroke-width="3"/>
+      <path d="M379 116C369 110 357 107 344 108" stroke-width="2.6"/>
+      <path d="M375 121C365 119 353 119 341 122" stroke-width="2.6"/>
+      <path d="M381 124C371 128 360 132 349 138" stroke-width="2.6"/>
+      <path d="M358 126L337 132" stroke-width="2.6"/>
+      <path d="M362 130L343 140" stroke-width="2.6"/>
+      <circle cx="425" cy="115" r="2.2" fill="#000" stroke="none"/>
+    </g>
+  </defs>
+  <!-- Vành ngoài và các vòng tròn đồng tâm -->
+  <circle cx="400" cy="400" r="388" stroke-width="7"/>
+  <circle cx="400" cy="400" r="372" stroke-width="2.5"/>
+  <circle cx="400" cy="400" r="350" stroke-width="4"/>
+  <circle cx="400" cy="400" r="334" stroke-width="9" stroke-dasharray="2 12"/>
+  <circle cx="400" cy="400" r="318" stroke-width="2.5"/>
+  <!-- Vành chim Lạc cách điệu -->
+  <use href="#bird" transform="rotate(0 400 400)"/>
+  <use href="#bird" transform="rotate(30 400 400)"/>
+  <use href="#bird" transform="rotate(60 400 400)"/>
+  <use href="#bird" transform="rotate(90 400 400)"/>
+  <use href="#bird" transform="rotate(120 400 400)"/>
+  <use href="#bird" transform="rotate(150 400 400)"/>
+  <use href="#bird" transform="rotate(180 400 400)"/>
+  <use href="#bird" transform="rotate(210 400 400)"/>
+  <use href="#bird" transform="rotate(240 400 400)"/>
+  <use href="#bird" transform="rotate(270 400 400)"/>
+  <use href="#bird" transform="rotate(300 400 400)"/>
+  <use href="#bird" transform="rotate(330 400 400)"/>
+  <circle cx="400" cy="400" r="264" stroke-width="4"/>
+  <circle cx="400" cy="400" r="248" stroke-width="2.5"/>
+  <!-- Vành hoa văn hình học (gấp khúc, chấm, vạch) -->
+  <path d="M 400.0 157.0 L 422.0 177.1 L 447.4 161.7 L 465.0 185.6 L 493.0 175.5 L 505.6 202.4 L 535.0 198.0 L 542.1 226.8 L 571.8 228.2 L 573.2 257.9 L 602.0 265.0 L 597.6 294.4 L 624.5 307.0 L 614.4 335.0 L 638.3 352.6 L 622.9 378.0 L 643.0 400.0 L 622.9 422.0 L 638.3 447.4 L 614.4 465.0 L 624.5 493.0 L 597.6 505.6 L 602.0 535.0 L 573.2 542.1 L 571.8 571.8 L 542.1 573.2 L 535.0 602.0 L 505.6 597.6 L 493.0 624.5 L 465.0 614.4 L 447.4 638.3 L 422.0 622.9 L 400.0 643.0 L 378.0 622.9 L 352.6 638.3 L 335.0 614.4 L 307.0 624.5 L 294.4 597.6 L 265.0 602.0 L 257.9 573.2 L 228.2 571.8 L 226.8 542.1 L 198.0 535.0 L 202.4 505.6 L 175.5 493.0 L 185.6 465.0 L 161.7 447.4 L 177.1 422.0 L 157.0 400.0 L 177.1 378.0 L 161.7 352.6 L 185.6 335.0 L 175.5 307.0 L 202.4 294.4 L 198.0 265.0 L 226.8 257.9 L 228.2 228.2 L 257.9 226.8 L 265.0 198.0 L 294.4 202.4 L 307.0 175.5 L 335.0 185.6 L 352.6 161.7 L 378.0 177.1 Z" stroke-width="3"/>
+  <circle cx="400" cy="400" r="213" stroke-width="3"/>
+  <circle cx="400" cy="400" r="198" stroke-width="2.5"/>
+  <circle cx="400" cy="400" r="186" stroke-width="12" stroke-dasharray="3 17" stroke-linecap="butt"/>
+  <circle cx="400" cy="400" r="169" stroke-width="3"/>
+  <circle cx="400" cy="400" r="156" stroke-width="8" stroke-dasharray="6 11"/>
+  <circle cx="400" cy="400" r="141" stroke-width="2.5"/>
+  <circle cx="400" cy="400" r="127" stroke-width="9" stroke-dasharray="0.5 17"/>
+  <circle cx="400" cy="400" r="112" stroke-width="3"/>
+  <!-- Vành tia và mặt trời ở tâm trống -->
+  <path d="M 400.0 330.0 L 400.0 296.0" stroke-width="5"/>
+  <path d="M 426.8 335.3 L 439.8 303.9" stroke-width="5"/>
+  <path d="M 449.5 350.5 L 473.5 326.5" stroke-width="5"/>
+  <path d="M 464.7 373.2 L 496.1 360.2" stroke-width="5"/>
+  <path d="M 470.0 400.0 L 504.0 400.0" stroke-width="5"/>
+  <path d="M 464.7 426.8 L 496.1 439.8" stroke-width="5"/>
+  <path d="M 449.5 449.5 L 473.5 473.5" stroke-width="5"/>
+  <path d="M 426.8 464.7 L 439.8 496.1" stroke-width="5"/>
+  <path d="M 400.0 470.0 L 400.0 504.0" stroke-width="5"/>
+  <path d="M 373.2 464.7 L 360.2 496.1" stroke-width="5"/>
+  <path d="M 350.5 449.5 L 326.5 473.5" stroke-width="5"/>
+  <path d="M 335.3 426.8 L 303.9 439.8" stroke-width="5"/>
+  <path d="M 330.0 400.0 L 296.0 400.0" stroke-width="5"/>
+  <path d="M 335.3 373.2 L 303.9 360.2" stroke-width="5"/>
+  <path d="M 350.5 350.5 L 326.5 326.5" stroke-width="5"/>
+  <path d="M 373.2 335.3 L 360.2 303.9" stroke-width="5"/>
+  <path d="M 400.0 336.0 L 407.2 373.0 L 432.0 344.6 L 419.8 380.2 L 455.4 368.0 L 427.0 392.8 L 464.0 400.0 L 427.0 407.2 L 455.4 432.0 L 419.8 419.8 L 432.0 455.4 L 407.2 427.0 L 400.0 464.0 L 392.8 427.0 L 368.0 455.4 L 380.2 419.8 L 344.6 432.0 L 373.0 407.2 L 336.0 400.0 L 373.0 392.8 L 344.6 368.0 L 380.2 380.2 L 368.0 344.6 L 392.8 373.0 Z" stroke-width="4.5"/>
+  <circle cx="400" cy="400" r="10" stroke-width="3.5"/>
+</svg>

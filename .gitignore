@@ -1,0 +1,23 @@
+# Bí mật và cấu hình cá nhân
+.env
+.env.*
+!.env.example
+
+# Môi trường Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+
+# Không đưa báo cáo, slide, ghi chú cá nhân lên kho công khai
+deliverables/
+report.md
+AutoRecovery save of Document1.docx
+_preview_desktop.png
+Logo Bộ Công An.png
+
+# Tệp tạm của hệ điều hành
+Thumbs.db
+.DS_Store
