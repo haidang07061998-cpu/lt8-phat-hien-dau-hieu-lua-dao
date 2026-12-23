@@ -43,6 +43,7 @@ STATIC_FILES = {
     "/logo-cong-an.png": ("logo-cong-an.png", "image/png"),
     "/logo-hoc-vien.png": ("logo-hoc-vien.png", "image/png"),
     "/hoc-vien-an-ninh.jpg": ("hoc-vien-an-ninh.jpg", "image/jpeg"),
+    "/banner-tieu-de.png": ("banner-tieu-de.png", "image/png"),
     "/dong-son-drum.svg": ("dong-son-drum.svg", "image/svg+xml"),
 }
 DISCLAIMER = "Kết quả chỉ mang tính hỗ trợ cảnh báo, không thay thế kiểm chứng thực tế."
